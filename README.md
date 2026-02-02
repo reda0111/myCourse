@@ -43,11 +43,13 @@ npm install
 ### 2. تشغيل السرفر
 
 #### الوضع العادي:
+
 ```bash
 npm start
 ```
 
 #### الوضع التطويري (مع nodemon):
+
 ```bash
 npm run dev
 ```
@@ -55,6 +57,7 @@ npm run dev
 ### 3. فتح المتصفح
 
 افتح المتصفح واذهب إلى:
+
 ```
 http://localhost:3000
 ```
@@ -62,9 +65,11 @@ http://localhost:3000
 ## 📚 API Endpoints
 
 ### GET `/api/hello`
+
 رسالة ترحيب من السرفر.
 
 **مثال الرد:**
+
 ```json
 {
   "message": "مرحبا بك في تطبيق Full Stack JavaScript!",
@@ -74,9 +79,11 @@ http://localhost:3000
 ```
 
 ### GET `/api/data`
+
 الحصول على قائمة المواضيع التعليمية.
 
 **مثال الرد:**
+
 ```json
 {
   "topics": [
@@ -89,9 +96,11 @@ http://localhost:3000
 ```
 
 ### POST `/api/message`
+
 إرسال رسالة للسرفر ليعالجها وترجعها.
 
 **طلب:**
+
 ```json
 {
   "message": "مرحبا"
@@ -99,6 +108,7 @@ http://localhost:3000
 ```
 
 **مثال الرد:**
+
 ```json
 {
   "received": "مرحبا",
@@ -120,6 +130,7 @@ npm run format     # تنسيق الكود باستخدام Prettier
 ## 🎓 إعدادات VS Code
 
 ### ميزات إعدادات VS Code:
+
 - ✅ **Auto Format on Save:** تنسيق تلقائي عند الحفظ
 - ✅ **Linting:** فحص أخطاء الكود الفورية
 - ✅ **Debugging:** تصحيح عبر Chrome/Node Debugger
@@ -128,14 +139,14 @@ npm run format     # تنسيق الكود باستخدام Prettier
 
 ### اختصارات مفيدة:
 
-| الاختصار | الإجراء |
-|---------|--------|
-| `F5` | بدء التصحيح (Debug) |
+| الاختصار       | الإجراء                  |
+| -------------- | ------------------------ |
+| `F5`           | بدء التصحيح (Debug)      |
 | `Ctrl+Shift+B` | تشغيل Task (npm install) |
-| `Ctrl+Shift+D` | فتح Debug view |
-| `Ctrl+Shift+P` | فتح Command Palette |
-| `Alt+Up/Down` | تحريك السطر |
-| `Ctrl+/` | تعليق/إلغاء تعليق |
+| `Ctrl+Shift+D` | فتح Debug view           |
+| `Ctrl+Shift+P` | فتح Command Palette      |
+| `Alt+Up/Down`  | تحريك السطر              |
+| `Ctrl+/`       | تعليق/إلغاء تعليق        |
 
 ## 🐛 التصحيح (Debugging)
 
@@ -154,22 +165,26 @@ npm run format     # تنسيق الكود باستخدام Prettier
 ## 📖 دليل التعلم الخطوة بخطوة
 
 ### الخطوة 1: فهم البنية
+
 - اقرأ `server.js` لفهم كيف يعمل Express
 - ادرس `index.html` و `style.css` للواجهة الأمامية
 - تابع `script.js` لفهم العمليات على الجانب الأمامي
 
 ### الخطوة 2: التعديل والتجريب
+
 - عدّل الرسالة الترحيبية في `server.js`
 - أضف endpoint جديد
 - عدّل styling في `style.css`
 
 ### الخطوة 3: التصحيح والفحص
+
 ```bash
 npm run lint      # اكتشف الأخطاء
 npm run format    # نسّق الكود تلقائياً
 ```
 
 ### الخطوة 4: بناء ميزات جديدة
+
 - أضف endpoint جديد في `server.js`
 - استدعها من `script.js` باستخدام `fetch()`
 - عدّل الواجهة لعرض البيانات الجديدة
@@ -177,6 +192,7 @@ npm run format    # نسّق الكود تلقائياً
 ## 🌟 نصائح احترافية
 
 ### 1. استخدام Console للتصحيح
+
 ```javascript
 // في script.js
 console.log('Debug:', data);
@@ -185,6 +201,7 @@ console.error('Error:', error);
 ```
 
 ### 2. التعامل مع الأخطاء (Error Handling)
+
 ```javascript
 try {
   const response = await fetch('/api/endpoint');
@@ -195,13 +212,16 @@ try {
 ```
 
 ### 3. استخدام المتغيرات البيئية
+
 قم بإنشاء `.env` file:
+
 ```
 PORT=3000
 NODE_ENV=development
 ```
 
 ### 4. Git Workflow
+
 ```bash
 git init
 git add .
@@ -215,6 +235,35 @@ git commit -m "initial commit"
 - VS Code (اختياري ولكن موصى به)
 - متصفح حديث (Chrome, Edge, Firefox)
 
+## 🦙 كيفية تثبيت Ollama
+
+Ollama هو أداة لتشغيل نماذج اللغة الكبيرة محلياً.
+
+### على Windows 10:
+
+1. قم بزيارة الموقع الرسمي: https://ollama.com/download وتحميل مثبت Windows.
+
+2. قم بتشغيل الملف المثبت واتبع التعليمات على الشاشة لإكمال التثبيت.
+
+3. بعد التثبيت، افتح Command Prompt أو PowerShell وتحقق من التثبيت:
+
+   ```
+   ollama --version
+   ```
+
+4. قم بسحب نموذج للبدء، على سبيل المثال:
+
+   ```
+   ollama pull llama2
+   ```
+
+5. قم بتشغيل النموذج:
+   ```
+   ollama run llama2
+   ```
+
+إذا واجهت مشاكل، تأكد من أن نظامك يلبي المتطلبات (Windows 10 أو أحدث، مع تمكين الافتراضية في BIOS إذا لزم الأمر).
+
 ## 🔗 موارد إضافية
 
 - [Express.js Documentation](https://expressjs.com/)
@@ -227,12 +276,14 @@ git commit -m "initial commit"
 إذا واجهت مشاكل:
 
 1. تحقق من وجود Node.js:
+
    ```bash
    node -v
    npm -v
    ```
 
 2. أعد تثبيت المشاريع:
+
    ```bash
    rm -rf node_modules
    npm install
