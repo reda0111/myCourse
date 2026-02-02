@@ -1,0 +1,20 @@
+{
+  "recommendations": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "rangav.vscode-thunder-client",
+    "ms-vscode.extension-pack-node",
+    "humao.rest-client",
+    "msjsdiag.debugger-for-chrome",
+    "aaron-bond.better-comments",
+    "CoenraadS.bracket-pair-colorizer-2",
+    "christian-kohler.path-intellisense",
+    "eamodio.errorlens",
+    "streetsidesoftware.code-spell-checker",
+    "eamodio.gitlens",
+    "johnpapa.peacock",
+    "christian-kohler.npm-intellisense",
+    "continue.continue",
+    "codeium.codeium"
+  ]
+}
